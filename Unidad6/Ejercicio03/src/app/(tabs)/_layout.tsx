@@ -7,7 +7,7 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Inicio',
+          title: 'Home',
           tabBarIcon: ({ color, size }) => (
             <SymbolView
               name={{ ios: 'house.fill', android: 'home', web: 'house' }}
@@ -20,10 +20,10 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="explore"
         options={{
-          title: 'Explore',
+          title: 'Búsqueda',
           tabBarIcon: ({ color, size }) => (
             <SymbolView
-              name="magnifyingglass"
+              name={{ ios: 'magnifyingglass', android: 'search', web: 'search' }}
               tintColor={color}
               size={size}
             />
