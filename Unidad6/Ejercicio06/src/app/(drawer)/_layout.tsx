@@ -1,4 +1,4 @@
-import { Ionicons } from '@expo/vector-icons';
+yimport { Ionicons } from '@expo/vector-icons';
 import { Drawer } from 'expo-router/drawer';
 import { StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
@@ -15,7 +15,7 @@ export default function DrawerLayout() {
         }}
       >
         <Drawer.Screen
-          name="(tabs)/index"
+          name="(tabs)"
           options={{
             drawerLabel: 'Inicio',
             title: 'Inicio',
@@ -29,7 +29,7 @@ export default function DrawerLayout() {
           }}
         />
         <Drawer.Screen
-          name="(tabs)/settings"
+          name="settings"
           options={{
             drawerLabel: 'Configuración',
             title: 'Configuración',
@@ -42,6 +42,8 @@ export default function DrawerLayout() {
             ),
           }}
         />
+        <Drawer.Screen name="index" options={{ drawerItemStyle: { display: 'none' } }} />
+        <Drawer.Screen name="profile" options={{ drawerItemStyle: { display: 'none' } }} />
       </Drawer>
     </GestureHandlerRootView>
   );

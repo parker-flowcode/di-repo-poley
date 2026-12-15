@@ -20,7 +20,7 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Inicio',
+          title: 'Home',
           tabBarIcon: ({ color, size }) => (
             <Ionicons
               name="home-outline"
@@ -31,12 +31,12 @@ export default function TabsLayout() {
         }}
       />
       <Tabs.Screen
-        name="settings"
+        name="profile"
         options={{
-          title: 'Configuración',
+          title: 'Perfil',
           tabBarIcon: ({ color, size }) => (
             <Ionicons
-              name="settings-outline"
+              name="person-outline"
               size={size}
               color={typeof color === 'string' ? color : undefined}
             />
